@@ -9,8 +9,10 @@ use Lendable\Message\Event\Event;
 use Lendable\Message\Query\Query;
 
 /**
- * A message is a command, an event or a query. Implement one of those
- * interfaces, not this one.
+ * The base interface of all messages. Each message is a command, an event or
+ * a query.
+ *
+ * Do not implement this interface directly. Implement Command, Event or Query.
  *
  * @phpstan-sealed Command|Event|Query
  */
