@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.3.0](https://github.com/Lendable/message/compare/2.2.0...2.3.0) (2026-12-11)
+
+
+### Features
+
+* Require PHP 8.4 ([#234](https://github.com/Lendable/message/issues/234)) ([a489016](https://github.com/Lendable/message/commit/a48901621d8954303a7ea5896b71536001610376))
+* Seal Message to Command, Event and Query ([#278](https://github.com/Lendable/message/issues/278)) ([31201f5](https://github.com/Lendable/message/commit/31201f5211b30b09a82941a52798aa79e288a9d7))
+
 ## [2.2.0](https://github.com/Lendable/message/compare/2.1.0...2.2.0) (2026-06-11)
 
 
