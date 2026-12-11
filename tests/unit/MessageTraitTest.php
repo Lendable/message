@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Unit\Lendable\Message;
 
+use Lendable\Message\Command\Command;
 use Lendable\Message\CorrelationId;
 use Lendable\Message\Message;
 use Lendable\Message\MessageId;
@@ -36,7 +37,7 @@ final class MessageTraitTest extends TestCase
         MessageId $causationId,
         CorrelationId $correlationId
     ): Message {
-        return new readonly class ($id, $causationId, $correlationId) implements Message {
+        return new readonly class ($id, $causationId, $correlationId) implements Command {
             use MessageTrait;
 
             public function __construct(
