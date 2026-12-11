@@ -4,6 +4,18 @@ declare(strict_types=1);
 
 namespace Lendable\Message;
 
+use Lendable\Message\Command\Command;
+use Lendable\Message\Event\Event;
+use Lendable\Message\Query\Query;
+
+/**
+ * The base interface of all messages. Each message is a command, an event or
+ * a query.
+ *
+ * Do not implement this interface directly. Implement Command, Event or Query.
+ *
+ * @phpstan-sealed Command|Event|Query
+ */
 interface Message
 {
     /**
