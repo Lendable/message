@@ -15,7 +15,7 @@
     },
     "require-dev": {
         "ergebnis/composer-normalize": "^2.59.0",
-        "ergebnis/phpstan-rules": "^2.19.0",
+        "ergebnis/phpstan-rules": "^2.20.0",
         "lendable/composer-license-checker": "^1.4.2",
         "lendable/phpunit-extensions": "^0.6",
         "php-cs-fixer/shim": "^3.95.33",
